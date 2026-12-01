@@ -1,0 +1,16 @@
+{
+  "name": "books-api-lab",
+  "version": "1.0.0",
+  "description": "Books REST API: offset + cursor pagination, validated POST with idempotent retries",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "compare": "node scripts/compare-pagination.js",
+    "evidence": "node scripts/capture-evidence.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.22.3"
+  }
+}
